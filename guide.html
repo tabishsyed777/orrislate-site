@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>How to reconcile payments · Orrislate</title>
+<meta name="description" content="A step-by-step guide to checking sales, payout deductions and bank credits.">
+<link rel="canonical" href="https://orrislate.pages.dev/guide.html">
+<meta property="og:title" content="How to reconcile payments · Orrislate">
+<meta property="og:description" content="A step-by-step guide to checking sales, payout deductions and bank credits.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://orrislate.pages.dev/guide.html">
+<meta property="og:image" content="https://orrislate.pages.dev/valley.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="orrislate.svg"><link rel="stylesheet" href="styles.css"><script src="tour.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap bar">
+<a class="logo" href="./"><img src="orrislate.svg" alt="" width="42" height="42">Orrislate</a>
+<nav id="nav" aria-label="Main"><a href="./#practice">Interactive demo</a><a href="guide.html">How it works</a><a href="./#pricing">Pricing</a><a href="help.html">Help</a></nav>
+<a class="btn dark login" href="https://orrislate-pilot.onrender.com/#signin">Sign in <span aria-hidden="true">↗</span></a>
+<button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false">☰</button>
+</div></header>
+<main id="main"><section class="wrap block reading"><p class="tag">Getting started</p><h1>Your first reconciliation.</h1>
+<p class="lead">Reconciliation means checking that the amount you expected matches what you received. Use the public demo for a quick lesson or follow the pilot instructions with your invitation.</p>
+<div class="actions"><a class="btn dark" href="./#practice">Open demo →</a><a class="btn light" href="#pilot">Pilot instructions ↓</a></div>
+<h2>A worked example</h2>
+<p>A shop records ₹1,00,000 in customer payments. Its provider lists ₹2,000 in fees and tax. The bank statement shows a single credit of ₹97,992.50. Is the provider holding back money?</p>
+<div class="math"><b>₹1,00,000 − ₹2,000 = ₹98,000</b><p>This is the expected bank credit after documented deductions.</p><b>₹98,000 − ₹97,992.50 = ₹7.50</b><p>This is the amount to investigate. It is not automatically a loss.</p></div>
+<p>In the example, a second fee slip explains the remaining ₹7.50. Adding that evidence reduces the expected credit to ₹97,992.50. If you could not find a slip, you would leave the difference open and ask the provider for a breakdown.</p>
+<h2 id="pilot">Using the pilot dashboard</h2>
+<h3>01. Activate and sign in</h3><p>Use the private setup link from your administrator to set a password of at least 12 characters. Sign in with the email attached to your workspace. Follow the authenticator setup and enter the current six-digit code. Keep the setup link and authenticator secret private.</p>
+<h3>02. Look at the overview</h3><p>Start with the sample data already in the workspace. The overview shows how many payment groups matched and how many exceptions remain. An exception is a difference or missing record that needs someone to check it. It does not always mean you lost money.</p>
+<h3>03. Inspect an exception</h3><p>Choose <b>Review exceptions</b>, then <b>Inspect</b> beside a record. Compare the invoice reference, gross amount, deductions and actual bank credit. If a deposit is missing, check the payout date and statement period before treating it as unpaid.</p>
+<h3>04. Try an import</h3><p>In <b>Imports</b>, choose the record type that matches your synthetic CSV or XLSX. Use separate files for invoices, payments, settlement lines and bank credits. Check the column mapping, date format, currency and the unit of each amount. Do not upload real financial information.</p>
+<h3>05. Run and review</h3><p>Choose <b>Run Reconciliation</b> after importing new examples. Inspect matches and remaining exceptions. If an adjustment is necessary, review the proposed debit and credit amounts under <b>Draft Journals</b>. A draft requires approval. The pilot does not post to your accounting system.</p>
+<h2>What the numbers mean</h2>
+<dl><dt>Gross payment</dt><dd>What the customer paid before deductions.</dd><dt>Net deposit</dt><dd>The payment less documented deductions, including applicable fees and taxes.</dd><dt>Settlement</dt><dd>The payout from a payment provider. It can combine several customer payments.</dd><dt>Variance</dt><dd>The difference between an expected deposit and the bank credit. When the bank record is missing, verify the statement before drawing a conclusion.</dd></dl>
+<a class="btn dark" href="help.html">Get help with access →</a></section>
+</main>
+<footer><div class="wrap"><div class="foot">
+<div><a class="logo" href="./"><img src="orrislate.svg" width="42" height="42" alt="">Orrislate</a><p>Payment reconciliation for finance teams.<br>Public demo with fictional records.</p></div>
+<div><strong>Product</strong><a href="./#practice">Review a deposit</a><a href="guide.html">Getting started</a><a href="pricing.html">Compare plans</a></div>
+<div><strong>Workspace</strong><a href="https://orrislate-pilot.onrender.com/#signin">Pilot sign in ↗</a><a href="help.html#access">Account help</a><a href="help.html#privacy">Privacy &amp; terms</a></div>
+</div><div class="end">© Orrislate <a href="#main">Back to top ↑</a></div></div></footer>
+</body></html>

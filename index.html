@@ -1,103 +1,98 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
-  <meta name="referrer" content="no-referrer">
-  <script defer src="tour.js"></script>
-  <title>Orrislate — Payment Settlement Reconciliation</title>
-  <link rel="icon" type="image/svg+xml" href="orrislate.svg" />
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="canonical" href="https://orrislate.pages.dev/">
-  <meta name="description" content="Try a fictional payment settlement, compare bank credits and review planned Orrislate pricing in Indian rupees.">
-  <meta property="og:title" content="Orrislate | Payment reconciliation">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://orrislate.pages.dev/">
-  <meta property="og:image" content="https://orrislate.pages.dev/valley.webp">
-  <meta property="og:description" content="See how a payment becomes a bank deposit with a guided reconciliation example.">
-  <meta name="twitter:card" content="summary_large_image">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Payment reconciliation · Orrislate</title>
+<meta name="description" content="Compare sales and bank deposits in an interactive example. Investigate missing payouts and compare plans.">
+<link rel="canonical" href="https://orrislate.pages.dev/">
+<meta property="og:title" content="Payment reconciliation · Orrislate">
+<meta property="og:description" content="Compare sales and bank deposits in an interactive example. Investigate missing payouts and compare plans.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://orrislate.pages.dev/">
+<meta property="og:image" content="https://orrislate.pages.dev/valley.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="orrislate.svg"><link rel="stylesheet" href="styles.css"><script src="tour.js" defer></script>
 </head>
-<body><a class="skip" href="#main">Skip to content</a>
-  <div id="auth-view" class="landing">
-    <header class="site-nav">
-      <a href="#overview" class="wordmark"><img width="34" height="34" src="orrislate.svg" alt="">Orrislate</a>
-      <nav id="site-links" aria-label="Product">
-        <a href="#practice">Try it</a><a href="#workflow">How it works</a><a href="#pricing">Pricing</a><a href="#questions">FAQ</a>
-      </nav>
-      <a class="pill" href="#workflow">Tour <span aria-hidden="true">↓</span></a>
-      <button id="site-menu" aria-expanded="false" aria-label="Navigation" aria-controls="site-links">☰</button>
-    </header>
-    <main id="main" tabindex="-1">
-      <section class="vista" id="overview">
-        <div class="intro">
-          <p class="eyebrow">Payment reconciliation · Product tour</p>
-          <h1>Every settlement,<br><span>accounted for.</span></h1>
-          <p class="lead">Match payouts to bank deposits, trace fees and resolve<br class="wide-only"> discrepancies with the evidence in one place.</p>
-          <a class="pill primary-action" href="#practice">Try an example <span aria-hidden="true">↓</span></a>
-        </div>
-        <div class="ledger-preview" aria-label="Example settlement">
-          <div class="preview-top">Settlement overview <small>Example</small></div>
-          <div class="preview-value">₹98,000 <span>✓ Matched</span></div>
-          <svg viewBox="0 0 320 74" aria-hidden="true">
-            <defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#ecffae" stop-opacity=".42"/><stop offset="1" stop-color="#ecffae" stop-opacity="0"/></linearGradient></defs>
-            <path d="M0 16H320 M0 39H320 M0 62H320" stroke="#ffffff42" stroke-dasharray="3 4"/>
-            <path d="M0 61L23 51 39 55 61 33 84 41 102 32 125 45 148 26 175 33 198 24 213 32 241 14 260 19 277 13 295 23 315 7V74H0Z" fill="url(#area)"/>
-            <path d="M0 61L23 51 39 55 61 33 84 41 102 32 125 45 148 26 175 33 198 24 213 32 241 14 260 19 277 13 295 23 315 7" fill="none" stroke="#efffbc" stroke-width="2" stroke-linejoin="round"/>
-            <circle cx="315" cy="7" r="4" fill="#efffbc"/>
-          </svg>
-          <div class="preview-row"><span>Gross ₹1,00,000</span><span>Fees &amp; tax ₹2,000</span></div>
-        </div>
-      </section>
-      <section class="story" id="workflow">
-        <div class="section-head"><h2>From payment<br>to proof.</h2><p>Follow a settlement from the original payment to the amount that reached your bank.</p></div>
-        <div class="steps">
-          <article><small>(01)</small><h3>Bring records together</h3><p>Import invoices, gateway reports and bank statements from CSV or Excel.</p>
-            <div class="scene"><div><small>Source records</small><strong>3 files</strong><span>Invoices · Payouts · Bank</span></div></div></article>
-          <article><small>(02)</small><h3>Match the net deposit</h3><p>Compare the payment against the deposit after documented fees and taxes.</p>
-            <div class="scene"><div><small>Expected deposit</small><strong>₹98,000</strong><span>₹1,00,000 less ₹2,000</span></div></div></article>
-          <article><small>(03)</small><h3>Review the difference</h3><p>Inspect the source records behind each discrepancy before approving a correction.</p>
-            <div class="scene"><div><small>Example shortfall</small><strong>₹7.50</strong><span>Awaiting evidence</span></div></div></article>
-        </div>
-      </section>
-      <section class="story lab" id="practice" aria-labelledby="practice-title">
-  <p class="eyebrow">Guided example · Fictional records</p>
-  <h2 id="practice-title">Does the deposit match?</h2>
-  <p>Start with ₹1,00,000 in sales. Subtract ₹2,000 in fees and tax. Now compare the expected ₹98,000 with a bank record.</p>
-  <div class="choices" role="group" aria-label="Choose a bank record" hidden>
-    <button aria-pressed="true">Full deposit</button>
-    <button aria-pressed="false">Short deposit</button>
-    <button aria-pressed="false">Missing record</button>
-  </div>
-  <div class="finding" role="status" aria-atomic="true">
-    <div><small>Bank credit</small><strong id="credit">₹98,000.00</strong></div>
-    <div><small>Difference</small><strong id="gap">₹0.00</strong></div>
-    <p id="action">Matched. Keep the bank reference with the settlement report.</p>
-  </div>
-  <noscript>Enable JavaScript to compare a short deposit and a missing record.</noscript>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap bar">
+<a class="logo" href="./"><img src="orrislate.svg" alt="" width="42" height="42">Orrislate</a>
+<nav id="nav" aria-label="Main"><a href="./#practice">Interactive demo</a><a href="guide.html">How it works</a><a href="./#pricing">Pricing</a><a href="help.html">Help</a></nav>
+<a class="btn dark login" href="https://orrislate-pilot.onrender.com/#signin">Sign in <span aria-hidden="true">↗</span></a>
+<button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false">☰</button>
+</div></header>
+<main id="main"><section class="hero" id="overview"><div class="wrap heroGrid">
+<div class="copy"><p class="tag"><i></i> Payment reconciliation</p>
+<h1>Did the money <em>reach your bank?</em></h1>
+<p class="lead">Orrislate compares your sales with your bank deposits. See what you earned, what went to fees and what’s still missing.</p>
+<div class="actions"><a class="btn dark" href="#practice">Try the demo <span aria-hidden="true">↓</span></a><a class="btn light" href="#pricing">Explore plans</a></div>
+<p class="note">No account needed for the demo. <a href="guide.html">Read the guide</a></p></div>
+<div class="glass"><div class="summary"><div class="top"><b>Settlement overview</b><small>Sample data</small></div>
+<p>Received in bank</p><strong>₹97,992<span>.50</span></strong>
+<svg viewBox="0 0 440 126" aria-hidden="true"><defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d6fb83" stop-opacity=".46"/><stop offset="1" stop-color="#d6fb83" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 26H440M0 61H440M0 97H440" stroke="#ffffff40" stroke-dasharray="4 6"/>
+<path d="M0 109L34 90 64 95 95 63 120 75 155 48 187 72 224 52 248 58 280 32 312 47 341 32 369 44 397 27 427 14V126H0Z" fill="url(#wash)"/>
+<path d="M0 109L34 90 64 95 95 63 120 75 155 48 187 72 224 52 248 58 280 32 312 47 341 32 369 44 397 27 427 14" fill="none" stroke="#d6fb83" stroke-width="3" stroke-linejoin="round"/><circle cx="427" cy="14" r="6" fill="#e2ffb4"/></svg>
+<div class="top"><span>Expected deposit</span><b>₹98,000.00</b></div>
+<a class="flag" href="#practice"><span>₹7.50 short</span><b>Investigate →</b></a></div></div>
+</div></section>
+<section id="practice" class="wrap block">
+<p class="tag">Interactive demo · Sample data</p><h2>Find the missing ₹7.50.</h2>
+<p class="lead">You sold ₹1,00,000 of goods. Your payment provider deducted ₹2,000. Choose a bank record below, then check whether the deposit matches.</p>
+<div class="board">
+<div class="records"><h3>1. Choose a deposit</h3>
+<button data-case="0" aria-pressed="true"><span><b>Short deposit</b><small>Payment 1048</small></span><strong>₹97,992.50</strong></button>
+<button data-case="1" aria-pressed="false"><span><b>Full deposit</b><small>Payment 1049</small></span><strong>₹98,000.00</strong></button>
+<button data-case="2" aria-pressed="false"><span><b>Missing deposit</b><small>Payment 1050</small></span><strong>Pending</strong></button>
+<p class="note">Each example uses the same sales amount and fees. Your choices stay in this tab.</p></div>
+<div class="finding"><h3>2. Compare the amounts</h3>
+<div class="line">Sales <b>₹1,00,000.00</b></div><div class="line">Fees and tax <b id="fee">− ₹2,000.00</b></div>
+<div class="line total">Expected in bank <b id="expected">₹98,000.00</b></div>
+<div aria-live="polite" aria-atomic="true">
+<div class="line">Bank record <b id="credit">₹97,992.50</b></div>
+<div class="line gap">Difference <b id="gap">₹7.50 short</b></div>
+<div id="guidance"><strong id="task">3. Check the provider statement</strong><p id="clue">Was there an extra fee? Check the supporting record before approving any correction.</p></div></div>
+<div class="actions"><button id="review" class="btn dark">View fee details →</button><button id="reset">Start over</button></div>
+</div></div>
+<noscript>Turn on JavaScript to switch examples or <a href="guide.html">follow the worked example</a>.</noscript>
 </section>
-<section id="controls" class="controls-band">
-        <p class="eyebrow">Financial controls</p><h2>Keep the final say.</h2>
-        <p>Orrislate prepares balanced journal drafts for review. A separate approver checks the evidence. Nothing posts automatically.</p>
-        <a class="pill" href="#questions">FAQ <span aria-hidden="true">↓</span></a>
-      </section>
-      <section class="story" id="pricing" aria-labelledby="plans-title">
-  <p class="eyebrow">Planned subscriptions · INR</p>
-  <h2 id="plans-title">Choose by volume.</h2>
-  <p>Estimate your monthly record count across payment, settlement and bank files. No signup or payment is available in this preview.</p>
-  <div class="tiers"><article><h3>Free</h3><strong>₹0</strong>per month<p>500 records/month<br>1 user</p></article><article><h3>Starter</h3><strong>₹1,499</strong>per month<p>5,000 records/month<br>3 users</p></article><article><h3>Growth</h3><strong>₹5,999</strong>per month<p>50,000 records/month<br>10 users</p></article><article><h3>Business</h3><strong>₹14,999</strong>per month<p>250,000 records/month<br>30 users</p></article></div>
-  <p>Annual billing is planned at a 20% discount on the three paid plans. Enterprise pricing is custom.</p>
+<section id="workflow" class="ink"><div class="wrap block"><p class="tag">How it works</p><h2>From sales to a balanced deposit.</h2>
+<div class="three"><article><small>01 / Import</small><h3>Bring your records together</h3><p>Start with an invoice list, a payment provider report and a bank statement. Match the column names so the same reference can be found in each file.</p></article>
+<article><small>02 / Compare</small><h3>Account for deductions</h3><p>Multiple sales can arrive as one deposit. Orrislate groups the records and subtracts documented fees and tax before comparing the total with the bank.</p></article>
+<article><small>03 / Review</small><h3>Investigate the difference</h3><p>Open an exception to see which amount is missing. Check the evidence and send any proposed accounting entry for a separate review.</p></article></div>
+<a class="btn light" href="guide.html">Read the step-by-step guide →</a></div></section>
+<section id="pricing" class="wrap block">
+<p class="tag">Pricing · Indian rupees</p><h2>Pick a plan for your workload.</h2>
+<p class="lead">Select any plan to see its features, limits and a worked example. These are proposed prices. The pilot is invite-only and checkout is closed.</p>
+<div class="switch" role="group" aria-label="Price interval"><button aria-pressed="true" data-period="month">Monthly</button><button aria-pressed="false" data-period="year">Annual · Save 20%</button></div>
+<div class="tiers"><a class="tier" href="free.html" data-limits="500,1,1">
+          <h3>Free</h3><p>One person exploring a small set of payments.</p><div><b data-month="0" data-year="0">₹0</b><span> / month</span></div>
+          <ul><li>500 records / month</li><li>1 user</li>
+          <li>5 investigations</li></ul><strong>Explore Free →</strong></a><a class="tier" href="starter.html" data-limits="5000,3,1">
+          <h3>Starter</h3><p>A small store with a separate reviewer.</p><div><b data-month="149900" data-year="1439040">₹1,499</b><span> / month</span></div>
+          <ul><li>5,000 records / month</li><li>3 users</li>
+          <li>50 investigations</li></ul><strong>Explore Starter →</strong></a><a class="tier" href="growth.html" data-limits="50000,10,1">
+          <h3>Growth</h3><p>Finance teams handling multiple sales channels.</p><div><b data-month="599900" data-year="5759040">₹5,999</b><span> / month</span></div>
+          <ul><li>50,000 records / month</li><li>10 users</li>
+          <li>500 investigations</li></ul><strong>Explore Growth →</strong></a><a class="tier" href="business.html" data-limits="250000,30,5">
+          <h3>Business</h3><p>Several entities with one finance team.</p><div><b data-month="1499900" data-year="14399040">₹14,999</b><span> / month</span></div>
+          <ul><li>250,000 records / month</li><li>30 users</li>
+          <li>2,000 investigations</li></ul><strong>Explore Business →</strong></a></div>
+<a class="enterprise" href="enterprise.html"><b>Enterprise · Custom pricing</b><span>Explore larger teams and ERP connections →</span></a>
+<a class="btn dark" href="pricing.html#calculator">Calculate my plan &amp; compare limits →</a>
 </section>
-<section id="questions" class="story questions">
-        <h2>Questions</h2>
-        <div>
-          <details><summary>Which files can I import?</summary><p>Upload CSV or XLSX files and map the columns to invoices, gateway payments, settlements, bank statements or ledger entries.</p></details>
-          <details><summary>How does Orrislate handle missing evidence?</summary><p>Unexplained differences stay open for review. You can inspect the source records and add supporting evidence before verification.</p></details>
-          <details><summary>What happens to my data?</summary><p>The examples run in your browser. This page has no analytics scripts, file uploads or account creation. Hosting providers may process IP addresses and request logs to deliver and protect the site. Please use only the examples provided.</p></details>
-          <details><summary>What are the preview terms and refund policy?</summary><p>This educational preview uses synthetic data. Do not rely on it for accounting decisions. It accepts no orders, so there are no charges to refund. Paid service terms will be published before checkout opens.</p></details>
-          <details><summary>Is this a live workspace?</summary><p>This walkthrough uses fictional amounts. It does not accept files, credentials or payments.</p></details>
-        </div>
-      </section>
-    </main>
-    <footer class="site-nav"><b>Orrislate</b><a href="#overview">Back to top ↑</a></footer>
-    </div></body></html>
+
+<section id="questions" class="wrap block faq"><div><p class="tag">Help center</p><h2>First time here?</h2><a href="help.html">Browse all questions →</a></div>
+<div><details open><summary>Where do I start?</summary><p>Use <a href="#practice">the demo</a> to review a sample deposit. Select Short deposit and open the fee details. Try Missing deposit next to see why an absent bank record is different from a ₹0 payment.</p></details>
+<details><summary>How do I open my dashboard?</summary><p>If you have an invitation, activate your account first. Then <a href="https://orrislate-pilot.onrender.com/#signin">sign in to the pilot</a> with your email, password and authenticator. The first visit can take a minute while the server starts.</p></details>
+<details><summary>Can I use my real statements?</summary><p>No. The public example uses fictional amounts. The hosted pilot is for synthetic files only. Do not enter real bank, card or customer information.</p></details>
+<details><summary>Does selecting a plan charge me?</summary><p>No. Every plan opens a detailed preview. The calculator helps you estimate future costs. No payment or subscription starts here.</p></details></div></section>
+</main>
+<footer><div class="wrap"><div class="foot">
+<div><a class="logo" href="./"><img src="orrislate.svg" width="42" height="42" alt="">Orrislate</a><p>Payment reconciliation for finance teams.<br>Public demo with fictional records.</p></div>
+<div><strong>Product</strong><a href="./#practice">Review a deposit</a><a href="guide.html">Getting started</a><a href="pricing.html">Compare plans</a></div>
+<div><strong>Workspace</strong><a href="https://orrislate-pilot.onrender.com/#signin">Pilot sign in ↗</a><a href="help.html#access">Account help</a><a href="help.html#privacy">Privacy &amp; terms</a></div>
+</div><div class="end">© Orrislate <a href="#main">Back to top ↑</a></div></div></footer>
+</body></html>
