@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Interactive demo · Orrislate</title>
+<meta name="description" content="Investigate a short deposit, match a complete payment and follow up on a missing credit.">
+<link rel="canonical" href="https://orrislate.pages.dev/demo.html">
+<meta property="og:title" content="Interactive demo · Orrislate">
+<meta property="og:description" content="Investigate a short deposit, match a complete payment and follow up on a missing credit.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://orrislate.pages.dev/demo.html">
+<meta property="og:image" content="https://orrislate.pages.dev/valley.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="orrislate.svg"><link rel="stylesheet" href="styles.css"><script src="tour.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap bar">
+<a class="logo" href="./"><img src="orrislate.svg" alt="" width="42" height="42">Orrislate</a>
+<nav id="nav" aria-label="Main"><a aria-current="page" href="demo.html">Interactive demo</a><a href="guide.html">How it works</a><a href="pricing.html">Pricing</a><a href="help.html">Help</a></nav>
+<a class="btn dark login" href="https://orrislate-pilot.onrender.com/#signin">Sign in <span aria-hidden="true">↗</span></a>
+<button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false">☰</button>
+</div></header>
+<main id="main"><section class="demoHead"><div class="wrap">
+<p class="tag">Interactive demo · No login required</p>
+<h1>Follow a payment<br>from sale to bank.</h1>
+<p class="lead">Take the reviewer’s seat. You’ll check the bank credit, look for a missing piece of evidence and decide what to do next. All three examples use fictional records.</p>
+</div></section>
+<section id="practice" class="wrap block">
+<p class="tag">Interactive demo · Sample data</p><h2>Find the missing ₹7.50.</h2>
+<p class="lead">You sold ₹1,00,000 of goods. Your payment provider deducted ₹2,000. Choose a bank record below, then check whether the deposit matches.</p>
+<div class="board">
+<div class="records"><h3>1. Choose a deposit</h3>
+<button data-case="0" aria-pressed="true"><span><b>Short deposit</b><small>Payment 1048</small></span><strong>₹97,992.50</strong></button>
+<button data-case="1" aria-pressed="false"><span><b>Full deposit</b><small>Payment 1049</small></span><strong>₹98,000.00</strong></button>
+<button data-case="2" aria-pressed="false"><span><b>Missing deposit</b><small>Payment 1050</small></span><strong>Pending</strong></button>
+<p class="note">Each example uses the same sales amount and fees. Your choices stay in this tab.</p></div>
+<div class="finding"><h3>2. Compare the amounts</h3>
+<div class="line">Sales <b>₹1,00,000.00</b></div><div class="line">Fees and tax <b id="fee">− ₹2,000.00</b></div>
+<div class="line total">Expected in bank <b id="expected">₹98,000.00</b></div>
+<div aria-live="polite" aria-atomic="true">
+<div class="line">Bank record <b id="credit">₹97,992.50</b></div>
+<div class="line gap">Difference <b id="gap">₹7.50 short</b></div>
+<div id="guidance"><strong id="task">3. Check the provider statement</strong><p id="clue">Was there an extra fee? Check the supporting record before approving any correction.</p></div></div>
+<div class="actions"><button id="review" class="btn dark">View fee details →</button><button id="reset">Start over</button></div>
+</div></div>
+
+<noscript>Turn on JavaScript to switch examples or <a href="guide.html">follow the worked example</a>.</noscript>
+</section>
+
+<section class="ink"><div class="wrap block">
+<p class="tag">Reading the result</p><h2>Three deposits. Three decisions.</h2>
+<div class="three"><article><small>1048 / Short deposit</small><h3>Check for a fee</h3><p>The difference of ₹7.50 is small, but it still needs an explanation. In this example a second fee slip documents an express settlement charge. With that evidence the two balances agree.</p></article>
+<article><small>1049 / Full deposit</small><h3>Confirm the identity</h3><p>The credit is the right amount. A second payout could have the same total, so compare the unique payout reference on both sides. PAY-1049 belongs to this payment.</p></article>
+<article><small>1050 / Missing deposit</small><h3>Keep the case open</h3><p>The April statement ends before the scheduled payment. The missing bank row leaves the result unknown. Ask for the May statement and follow up with the provider if the credit still hasn’t arrived.</p></article></div>
+<a class="btn light" href="guide.html#pilot">Learn the dashboard workflow →</a></div></section>
+<section class="wrap block pair"><h2>How many payments do you handle?</h2><div><p class="lead">Estimate the number of rows in your reports and see which plan gives your reviewers enough capacity.</p><div class="actions"><a class="btn dark" href="pricing.html#calculator">Find my plan →</a></div></div></section>
+</main>
+<footer><div class="wrap"><div class="foot">
+<div><a class="logo" href="./"><img src="orrislate.svg" width="42" height="42" alt="">Orrislate</a><p>Payment reconciliation for finance teams.<br>Public demo with fictional records.</p></div>
+<div><strong>Product</strong><a href="demo.html">Review a deposit</a><a href="guide.html">Getting started</a><a href="pricing.html">Compare plans</a></div>
+<div><strong>Workspace</strong><a href="https://orrislate-pilot.onrender.com/#signin">Pilot sign in ↗</a><a href="help.html#access">Account help</a><a href="help.html#privacy">Privacy &amp; terms</a></div>
+</div><div class="end">© Orrislate <a href="#main">Back to top ↑</a></div></div></footer>
+</body></html>

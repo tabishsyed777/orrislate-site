@@ -142,3 +142,92 @@ html{scroll-behavior:smooth}
 .copy>*{animation:rise .7s var(--ease) backwards}.copy h1{animation-delay:.07s}.copy .lead{animation-delay:.14s}.copy .actions{animation-delay:.2s}.summary svg{animation:draw 1.25s var(--ease) .3s backwards}
 @supports(animation-timeline:view()){@keyframes lift{from{translate:0 20px}to{translate:0 0}}.tier,.three article{animation:lift linear both;animation-timeline:view();animation-range:entry 0% entry 25%}}
 }
+
+/* Shared editorial layouts and page transitions */
+nav [aria-current]{color:#315a3a;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:9px}
+.planHero,.articleTop,.demoHead{background:linear-gradient(115deg,#f1f6ee,#fff)}
+.planGrid,.pair{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7%}
+.planGrid{padding-block:clamp(55px,6vw,105px)}
+.planGrid h1{font-size:clamp(54px,5.4vw,92px)}
+.back{display:inline-block;margin-bottom:35px;text-decoration:none;color:#375746}
+.back:hover{text-decoration:underline}
+.priceFrame{background:linear-gradient(130deg,#20442840,transparent),url(valley.webp) center bottom/cover;border-radius:36px;padding:clamp(32px,4vw,75px);display:grid;place-items:center}
+.priceCard{width:100%;max-width:485px;background:#ffffffef;box-shadow:0 18px 60px #102d2638;border-radius:26px;backdrop-filter:blur(22px);padding:clamp(24px,2.4vw,46px)}
+.priceCard h2{font-size:clamp(28px,2.45vw,42px);margin:0}
+.priceCard small{color:#425a4a;font-size:14px}
+.priceCard .switch{font-size:15px;margin-top:18px}
+.priceCard button{padding:9px 14px}
+.mainPrice{margin-top:17px;font-size:clamp(29px,3vw,52px);letter-spacing:-.06em;line-height:1.25;font-weight:550}
+.mainPrice span{font-size:18px;letter-spacing:-.025em;font-weight:400}
+.priceCard p{margin:10px 0 22px;font-size:16px}
+.priceCard .line{border-top:1px solid var(--line);font-size:17px}
+.priceCard .note{margin:16px 0 0;font-size:15px}
+.features{margin-bottom:0;gap:18px}
+.features article{padding:clamp(25px,2.6vw,44px);border-radius:24px;background:#f0f5ef;border:none}
+.features small{display:inline-grid;place-items:center;background:var(--deep);color:white;width:46px;height:46px;border-radius:50%}
+.caseBand{background:#f2f6f0}
+.usage{background:white;padding:clamp(24px,3vw,55px);border-radius:28px;border:1px solid var(--line)}
+.usage p{margin:20px 0}
+.usage b{font-size:clamp(34px,4vw,65px);font-weight:500;letter-spacing:-.06em;color:var(--ink)}
+meter{width:100%;height:28px;accent-color:#416a50}
+meter::-webkit-meter-bar{background:#e2eadf;border:0}
+meter::-webkit-meter-optimum-value{background:#416a50;border-radius:24px}
+.next,.articleTop,.demoHead{color:white;background:linear-gradient(95deg,#0c2c24fa 12%,#113525e6 43%,#11352533),url(valley.webp) 50% 72%/cover;padding:clamp(55px,6vw,110px) 0}
+.next{border-radius:35px;margin-bottom:90px;padding-inline:5%}
+.next h2,.articleTop h1,.demoHead h1{max-width:17ch}
+.articleTop h1,.demoHead h1{font-size:clamp(48px,5.25vw,89px)}
+.next p,.articleTop p,.demoHead p{color:#fff;max-width:49ch;font-size:clamp(19px,1.6vw,25px)}
+.next .tag,.articleTop .tag,.demoHead .tag{color:var(--accent);font-size:14px}
+.next .actions,.articleTop .actions{gap:24px}
+.articleTop .dark{color:#173624;background:var(--accent)}
+.articleTop .light{background:transparent;color:white}
+.articleTop .light:hover{background:#103b31}
+.reading>h2:first-child{margin-top:0}
+.reading h3{padding-top:27px;border-top:1px solid var(--line)}
+.reading h3:first-child{border:none;padding-top:0}
+.reading .math{border-left:5px solid #587a41}
+.reading dl{padding:1px 35px 22px;border-radius:22px;background:var(--paper)}
+.reading dd{color:var(--muted)}
+#calculator{background:linear-gradient(100deg,#f2f7f1,#e5f1e3)}
+.tier{position:relative}
+.tier:focus-visible{outline-offset:4px}
+.tier:hover strong,.tier:focus-visible strong{background:#def1c2;color:var(--ink)}
+@media(max-width:1050px){
+.planGrid{gap:4%}.priceFrame{padding:24px}.priceCard .switch button{padding:8px 11px}
+}
+@media(max-width:900px){
+.planGrid,.pair{grid-template-columns:1fr;gap:26px}
+.priceFrame{padding:35px 5%}
+.planGrid h1{max-width:16ch}
+.articleTop,.demoHead,.next{background-image:linear-gradient(105deg,#0c2c24f5,#14381cba),url(valley.webp)}
+}
+@media(max-width:550px){
+.priceCard{padding:20px}.priceFrame{padding:16px;border-radius:30px}
+.priceCard .switch button{font-size:14px;padding:8px}
+.priceCard .line{font-size:16px}
+.planGrid h1,.articleTop h1,.demoHead h1{font-size:clamp(40px,11vw,56px)}
+.next{margin-bottom:48px}.next .actions,.articleTop .actions{gap:15px}
+.reading dl{padding-inline:18px}.priceCard small{font-size:12px}
+}
+@media(prefers-reduced-motion:no-preference){
+  a,button,summary,.tier strong{transition:color .25s,background-color .25s,box-shadow .3s,transform .3s var(--ease),border-color .25s}
+  .priceFrame,.usage,.articleTop .wrap,.demoHead .wrap,.planGrid>div:first-child,.reading>.math,main>#pricing>.tag,main>#pricing>h1{animation:rise .6s var(--ease) backwards}
+  .priceFrame{animation-delay:.09s}
+  .records button:hover,.features article:hover{transform:translateY(-3px)}
+  .features article{transition:transform .32s var(--ease)}
+  details[open] p,.shown,.changed{animation:reveal .32s var(--ease)}
+  @keyframes reveal{from{opacity:0;transform:translateY(7px)}}
+  @keyframes exitPage{to{opacity:0;transform:translateY(-9px)}}
+  @keyframes enterPage{from{opacity:0;transform:translateY(13px)}}
+  @supports(view-transition-name:page){
+    header{view-transition-name:site-header}
+    ::view-transition-old(root){animation:exitPage .18s ease-in both}
+    ::view-transition-new(root){animation:enterPage .32s .1s var(--ease) both}
+    ::view-transition-group(site-header){animation-duration:.28s}
+  }
+}
+@view-transition{navigation:auto}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
+}

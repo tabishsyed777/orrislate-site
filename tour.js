@@ -70,3 +70,28 @@ if (id("volume")) {
   id("calculator").oninput = calc;
   calc();
 }
+
+function reveal(node) {
+  if (!node || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  node.classList.remove("changed");
+  requestAnimationFrame(() => requestAnimationFrame(() => node.classList.add("changed")));
+}
+document.addEventListener("click", event => {
+  if (event.target.closest("[data-case],#review,#reset")) reveal(id("guidance"));
+  if (event.target.closest("[data-period]")) {
+    document.querySelectorAll("[data-month]").forEach(node => reveal(node.parentElement));
+  }
+});
+
+// Retain the selected billing period while comparing plans in this tab.
+try {
+  if (sessionStorage.getItem("orrislate-price-period") === "year") setPeriod("year");
+} catch { /* The switch still works when browser storage is disabled. */ }
+periods.forEach(button => button.addEventListener("click", () => {
+  try { sessionStorage.setItem("orrislate-price-period", button.dataset.period); } catch {}
+}));
+window.addEventListener("pageshow", e => {
+  if (!e.persisted) return;
+  toggle(false);
+  try { setPeriod(sessionStorage.getItem("orrislate-price-period") === "year" ? "year" : "month"); } catch {}
+});

@@ -19,6 +19,9 @@ jobs:
             curl -fsS --max-time 15 -D headers "$base/" -o page &&
             grep -Fq 'id="practice"' page &&
             grep -Fq 'id="pricing"' page &&
+            grep -Fq 'href="starter.html"' page &&
+            grep -Fq 'href="free.html"' page &&
+            grep -Fq 'href="demo.html"' page &&
             grep -iq "frame-ancestors 'none'" headers &&
             grep -iq 'x-content-type-options: nosniff' headers &&
             curl -fsS --max-time 15 "$base/tour.js" -o tour &&

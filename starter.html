@@ -6,10 +6,10 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
 <title>Starter plan · Orrislate</title>
-<meta name="description" content="A small store with a separate reviewer.">
+<meta name="description" content="For small stores where one person checks payments and another approves corrections.">
 <link rel="canonical" href="https://orrislate.pages.dev/starter.html">
 <meta property="og:title" content="Starter plan · Orrislate">
-<meta property="og:description" content="A small store with a separate reviewer.">
+<meta property="og:description" content="For small stores where one person checks payments and another approves corrections.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://orrislate.pages.dev/starter.html">
 <meta property="og:image" content="https://orrislate.pages.dev/valley.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,22 +19,46 @@
 <a href="#main" class="skip">Skip to content</a>
 <header><div class="wrap bar">
 <a class="logo" href="./"><img src="orrislate.svg" alt="" width="42" height="42">Orrislate</a>
-<nav id="nav" aria-label="Main"><a href="./#practice">Interactive demo</a><a href="guide.html">How it works</a><a href="./#pricing">Pricing</a><a href="help.html">Help</a></nav>
+<nav id="nav" aria-label="Main"><a href="demo.html">Interactive demo</a><a href="guide.html">How it works</a><a aria-current="page" href="pricing.html">Pricing</a><a href="help.html">Help</a></nav>
 <a class="btn dark login" href="https://orrislate-pilot.onrender.com/#signin">Sign in <span aria-hidden="true">↗</span></a>
 <button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false">☰</button>
 </div></header>
-<main id="main">
-    <section class="wrap block reading"><a href="./#pricing">← All plans</a><p class="tag">Plan preview · Starter</p>
-    <h1>Starter</h1><p class="lead">A small store with a separate reviewer.</p><div class="math"><h3>₹1,499 per month</h3><p>₹1,499 monthly or ₹14,390.40 for a full year. Annual billing saves ₹3,597.60 compared with twelve monthly payments. A 14-day trial is planned when subscriptions open. No trial starts on this page.</p>
-    <a class="btn dark" href="./#practice">Try the free demo →</a></div>
-    <h2>What’s included</h2><p>Starter adds room for three people, two connections and 50 investigations a month. It suits a single company that wants a second person to check its records. Consider Growth when you need forecasting or more than 5,000 records.</p><dl class="limits"><div><dt>Organizations</dt><dd>1</dd></div><div><dt>Users</dt><dd>3</dd></div><div><dt>Integration slots</dt><dd>2</dd></div><div><dt>Records per month</dt><dd>5,000</dd></div><div><dt>Investigations per month</dt><dd>50</dd></div></dl>
-    <p class="note">Integration slots describe planned capacity. Live financial connections and paid checkout are disabled.</p>
-    <h2>Would it fit your team?</h2><p>A shop processes 1,000 orders a month. One invoice, payment and settlement line per order plus 30 bank credits means 3,030 records. Two teammates can work on the same shop and leave a seat for a reviewer.</p>
-    <div class="actions"><a class="btn dark" href="pricing.html#calculator">Calculate my plan →</a>
-    <a href="guide.html">See how it works</a></div></section></main>
+<main id="main"><section class="planHero">
+<div class="wrap planGrid">
+<div><a class="back" href="pricing.html">← Compare plans</a>
+<p class="tag">Orrislate / Starter</p>
+<h1>Review payouts together.</h1><p class="lead">For small stores where one person checks payments and another approves corrections.</p>
+<div class="actions"><a class="btn dark" href="demo.html">Try the interactive demo ↗</a><a class="btn light" href="pricing.html#calculator">Check your volume</a></div>
+</div>
+<div class="priceFrame"><div class="priceCard">
+<div class="top"><h2>Starter</h2><small>Plan preview</small></div>
+<div class="switch" role="group" aria-label="Price interval"><button aria-pressed="true" data-period="month">Monthly</button><button aria-pressed="false" data-period="year">Annual · Save 20%</button></div>
+<div class="mainPrice"><b data-month="149900" data-year="1439040">₹1,499</b><span> / month</span></div>
+<p>Save ₹3,597.60 a year with annual billing.</p>
+<div class="line">Monthly records<b>5,000</b></div>
+<div class="line">Team members<b>3</b></div>
+<div class="line">Organizations<b>1</b></div>
+<p class="note">The pilot is by invitation. No charge or automatic enrollment.</p>
+</div></div>
+</div></section>
+<section class="wrap block value"><div class="pair"><div><p class="tag">What you get</p><h2>A second pair of eyes.</h2></div><p class="lead">Starter adds room for three people, two connections and 50 investigations a month. It suits a single company that wants a second person to check its records. Consider Growth when you need forecasting or more than 5,000 records.</p></div>
+<div class="three features"><article><small>01</small><h3>Capture the evidence</h3><p>Map sales and bank reports from CSV or Excel. Keep the source reference with every payment you review.</p></article><article><small>02</small><h3>Review together</h3><p>Share review work across up to 3 users. Separate the person preparing a draft from the person approving it.</p></article><article><small>03</small><h3>Investigate differences</h3><p>Look into up to 50 cases each month. Start with missing deposits or deductions that have no supporting record.</p></article></div>
+</section>
+<section class="caseBand"><div class="wrap block pair"><div><p class="tag">Worked example · Starter</p><h2>A shop with 1,000 orders</h2><p class="lead">A shop processes 1,000 orders a month. One invoice, payment and settlement line per order plus 30 bank credits means 3,030 records. Two teammates can work on the same shop and leave a seat for a reviewer.</p></div>
+<div class="usage"><div class="top"><strong>Monthly records</strong><small>Example</small></div>
+<p><b>3,030</b> of 5,000</p>
+<meter min="0" max="5000" value="3030" aria-label="Example record usage"></meter>
+<p>1,970 records left at this volume.</p><a href="pricing.html#calculator">Estimate your own usage →</a>
+</div></div></section>
+<section class="wrap block pair"><div><p class="tag">The details</p><h2>Before you decide.</h2><p class="lead">₹1,499 monthly or ₹14,390.40 for a full year. Annual billing saves ₹3,597.60 compared with twelve monthly payments. A 14-day trial is planned when subscriptions open. No trial starts on this page.</p>
+<p class="note">Integration slots are planned capacity. Live connections and checkout are currently unavailable.</p></div>
+<dl class="limits"><div><dt>Organizations</dt><dd>1</dd></div><div><dt>Users</dt><dd>3</dd></div><div><dt>Integration slots</dt><dd>2</dd></div><div><dt>Records per month</dt><dd>5,000</dd></div><div><dt>Investigations per month</dt><dd>50</dd></div></dl></section>
+<section class="wrap next"><p class="tag">Your next step</p><h2>Growing beyond 5,000 records?</h2><p>Growth gives a single organization ten seats and ten times the monthly record capacity.</p>
+<div class="actions"><a class="btn light" href="growth.html">Explore Growth →</a><a href="guide.html">See the full workflow</a></div></section>
+</main>
 <footer><div class="wrap"><div class="foot">
 <div><a class="logo" href="./"><img src="orrislate.svg" width="42" height="42" alt="">Orrislate</a><p>Payment reconciliation for finance teams.<br>Public demo with fictional records.</p></div>
-<div><strong>Product</strong><a href="./#practice">Review a deposit</a><a href="guide.html">Getting started</a><a href="pricing.html">Compare plans</a></div>
+<div><strong>Product</strong><a href="demo.html">Review a deposit</a><a href="guide.html">Getting started</a><a href="pricing.html">Compare plans</a></div>
 <div><strong>Workspace</strong><a href="https://orrislate-pilot.onrender.com/#signin">Pilot sign in ↗</a><a href="help.html#access">Account help</a><a href="help.html#privacy">Privacy &amp; terms</a></div>
 </div><div class="end">© Orrislate <a href="#main">Back to top ↑</a></div></div></footer>
 </body></html>
