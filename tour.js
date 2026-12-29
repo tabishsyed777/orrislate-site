@@ -40,7 +40,7 @@ if (id("review")) {
   id("review").onclick = () => step < 2 ? showCase(current,step+1) : showCase((current+1)%3,0);
   id("reset").onclick = () => showCase(0,0);
 }
-const money = n => new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",minimumFractionDigits:0,maximumFractionDigits:2}).format(n/100);
+const money = n => new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",minimumFractionDigits:n%100 ? 2 : 0,maximumFractionDigits:2}).format(n/100);
 const periods = document.querySelectorAll("[data-period]");
 function setPeriod(period) {
   periods.forEach(button => button.setAttribute("aria-pressed",String(button.dataset.period === period)));
