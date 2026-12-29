@@ -9,24 +9,32 @@
   <title>Orrislate — Payment Settlement Reconciliation</title>
   <link rel="icon" type="image/svg+xml" href="orrislate.svg" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="canonical" href="https://orrislate.pages.dev/">
+  <meta name="description" content="Try a fictional payment settlement, compare bank credits and review planned Orrislate pricing in Indian rupees.">
+  <meta property="og:title" content="Orrislate | Payment reconciliation">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://orrislate.pages.dev/">
+  <meta property="og:image" content="https://orrislate.pages.dev/valley.webp">
+  <meta property="og:description" content="See how a payment becomes a bank deposit with a guided reconciliation example.">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
-<body>
+<body><a class="skip" href="#main">Skip to content</a>
   <div id="auth-view" class="landing">
     <header class="site-nav">
       <a href="#overview" class="wordmark"><img width="34" height="34" src="orrislate.svg" alt="">Orrislate</a>
       <nav id="site-links" aria-label="Product">
-        <a href="#overview">Overview</a><a href="#workflow">How it works</a><a href="#controls">Controls</a><a href="#questions">FAQ</a>
+        <a href="#practice">Try it</a><a href="#workflow">How it works</a><a href="#pricing">Pricing</a><a href="#questions">FAQ</a>
       </nav>
       <a class="pill" href="#workflow">Tour <span aria-hidden="true">↓</span></a>
       <button id="site-menu" aria-expanded="false" aria-label="Navigation" aria-controls="site-links">☰</button>
     </header>
-    <main>
+    <main id="main" tabindex="-1">
       <section class="vista" id="overview">
         <div class="intro">
           <p class="eyebrow">Payment reconciliation · Product tour</p>
           <h1>Every settlement,<br><span>accounted for.</span></h1>
           <p class="lead">Match payouts to bank deposits, trace fees and resolve<br class="wide-only"> discrepancies with the evidence in one place.</p>
-          <a class="pill primary-action" href="#workflow">Explore workflow <span aria-hidden="true">↓</span></a>
+          <a class="pill primary-action" href="#practice">Try an example <span aria-hidden="true">↓</span></a>
         </div>
         <div class="ledger-preview" aria-label="Example settlement">
           <div class="preview-top">Settlement overview <small>Example</small></div>
@@ -52,16 +60,41 @@
             <div class="scene"><div><small>Example shortfall</small><strong>₹7.50</strong><span>Awaiting evidence</span></div></div></article>
         </div>
       </section>
-      <section id="controls" class="controls-band">
+      <section class="story lab" id="practice" aria-labelledby="practice-title">
+  <p class="eyebrow">Guided example · Fictional records</p>
+  <h2 id="practice-title">Does the deposit match?</h2>
+  <p>Start with ₹1,00,000 in sales. Subtract ₹2,000 in fees and tax. Now compare the expected ₹98,000 with a bank record.</p>
+  <div class="choices" role="group" aria-label="Choose a bank record" hidden>
+    <button aria-pressed="true">Full deposit</button>
+    <button aria-pressed="false">Short deposit</button>
+    <button aria-pressed="false">Missing record</button>
+  </div>
+  <div class="finding" role="status" aria-atomic="true">
+    <div><small>Bank credit</small><strong id="credit">₹98,000.00</strong></div>
+    <div><small>Difference</small><strong id="gap">₹0.00</strong></div>
+    <p id="action">Matched. Keep the bank reference with the settlement report.</p>
+  </div>
+  <noscript>Enable JavaScript to compare a short deposit and a missing record.</noscript>
+</section>
+<section id="controls" class="controls-band">
         <p class="eyebrow">Financial controls</p><h2>Keep the final say.</h2>
         <p>Orrislate prepares balanced journal drafts for review. A separate approver checks the evidence. Nothing posts automatically.</p>
         <a class="pill" href="#questions">FAQ <span aria-hidden="true">↓</span></a>
       </section>
-      <section id="questions" class="story questions">
+      <section class="story" id="pricing" aria-labelledby="plans-title">
+  <p class="eyebrow">Planned subscriptions · INR</p>
+  <h2 id="plans-title">Choose by volume.</h2>
+  <p>Estimate your monthly record count across payment, settlement and bank files. No signup or payment is available in this preview.</p>
+  <div class="tiers"><article><h3>Free</h3><strong>₹0</strong>per month<p>500 records/month<br>1 user</p></article><article><h3>Starter</h3><strong>₹1,499</strong>per month<p>5,000 records/month<br>3 users</p></article><article><h3>Growth</h3><strong>₹5,999</strong>per month<p>50,000 records/month<br>10 users</p></article><article><h3>Business</h3><strong>₹14,999</strong>per month<p>250,000 records/month<br>30 users</p></article></div>
+  <p>Annual billing is planned at a 20% discount on the three paid plans. Enterprise pricing is custom.</p>
+</section>
+<section id="questions" class="story questions">
         <h2>Questions</h2>
         <div>
           <details><summary>Which files can I import?</summary><p>Upload CSV or XLSX files and map the columns to invoices, gateway payments, settlements, bank statements or ledger entries.</p></details>
           <details><summary>How does Orrislate handle missing evidence?</summary><p>Unexplained differences stay open for review. You can inspect the source records and add supporting evidence before verification.</p></details>
+          <details><summary>What happens to my data?</summary><p>The examples run in your browser. This page has no analytics scripts, file uploads or account creation. Hosting providers may process IP addresses and request logs to deliver and protect the site. Please use only the examples provided.</p></details>
+          <details><summary>What are the preview terms and refund policy?</summary><p>This educational preview uses synthetic data. Do not rely on it for accounting decisions. It accepts no orders, so there are no charges to refund. Paid service terms will be published before checkout opens.</p></details>
           <details><summary>Is this a live workspace?</summary><p>This walkthrough uses fictional amounts. It does not accept files, credentials or payments.</p></details>
         </div>
       </section>

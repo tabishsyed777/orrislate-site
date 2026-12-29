@@ -32,3 +32,19 @@ const el = id => document.getElementById(id);
       menuButton.focus();
     }
   });
+const scenarios = [
+  [9800000, "Matched. Keep the bank reference with the settlement report."],
+  [9799250, "Short by ₹7.50. Check the fee statement and request evidence before approving a correction."],
+  [null, "No bank record yet. Check the settlement date and request the statement before treating this as a loss."]
+];
+const rupees = new Intl.NumberFormat("en-IN", {style:"currency", currency:"INR"});
+const choices = document.querySelector(".choices");
+const buttons = choices.querySelectorAll("button");
+buttons.forEach((button, i) => button.addEventListener("click", () => {
+  const [credit, guidance] = scenarios[i];
+  buttons.forEach(b => b.setAttribute("aria-pressed", String(b === button)));
+  el("credit").textContent = credit === null ? "Pending" : rupees.format(credit / 100);
+  el("gap").textContent = credit === null ? "Unknown" : rupees.format((9800000 - credit) / 100);
+  el("action").textContent = guidance;
+}));
+choices.hidden = false;

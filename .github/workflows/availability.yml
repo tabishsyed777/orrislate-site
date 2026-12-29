@@ -1,0 +1,29 @@
+name: Public walkthrough health
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17,47 * * * *'
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Verify public HTTPS, security headers and core assets
+        run: |
+          set -eu
+          base=https://orrislate.pages.dev
+          check() {
+            curl -fsS --max-time 15 -D headers "$base/" -o page &&
+            grep -Fq 'id="practice"' page &&
+            grep -Fq 'id="pricing"' page &&
+            grep -iq "frame-ancestors 'none'" headers &&
+            grep -iq 'x-content-type-options: nosniff' headers &&
+            curl -fsS --max-time 15 "$base/tour.js" -o tour &&
+            grep -Fq 'scenarios' tour &&
+            curl -fsS --max-time 15 "$base/styles.css" -o style &&
+            grep -Fq '.finding' style
+          }
+          check || { sleep 15; check; }

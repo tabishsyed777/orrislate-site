@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://orrislate.pages.dev/sitemap.xml
