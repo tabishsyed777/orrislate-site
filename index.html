@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <script defer src="tour.js"></script>
+  <title>Orrislate — Payment Settlement Reconciliation</title>
+  <link rel="icon" type="image/svg+xml" href="orrislate.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="auth-view" class="landing">
+    <header class="site-nav">
+      <a href="#overview" class="wordmark"><img width="34" height="34" src="orrislate.svg" alt="">Orrislate</a>
+      <nav id="site-links" aria-label="Product">
+        <a href="#overview">Overview</a><a href="#workflow">How it works</a><a href="#controls">Controls</a><a href="#questions">FAQ</a>
+      </nav>
+      <a class="pill" href="#workflow">Tour <span aria-hidden="true">↓</span></a>
+      <button id="site-menu" aria-expanded="false" aria-label="Navigation" aria-controls="site-links">☰</button>
+    </header>
+    <main>
+      <section class="vista" id="overview">
+        <div class="intro">
+          <p class="eyebrow">Payment reconciliation · Product tour</p>
+          <h1>Every settlement,<br><span>accounted for.</span></h1>
+          <p class="lead">Match payouts to bank deposits, trace fees and resolve<br class="wide-only"> discrepancies with the evidence in one place.</p>
+          <a class="pill primary-action" href="#workflow">Explore workflow <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="ledger-preview" aria-label="Example settlement">
+          <div class="preview-top">Settlement overview <small>Example</small></div>
+          <div class="preview-value">₹98,000 <span>✓ Matched</span></div>
+          <svg viewBox="0 0 320 74" aria-hidden="true">
+            <defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#ecffae" stop-opacity=".42"/><stop offset="1" stop-color="#ecffae" stop-opacity="0"/></linearGradient></defs>
+            <path d="M0 16H320 M0 39H320 M0 62H320" stroke="#ffffff42" stroke-dasharray="3 4"/>
+            <path d="M0 61L23 51 39 55 61 33 84 41 102 32 125 45 148 26 175 33 198 24 213 32 241 14 260 19 277 13 295 23 315 7V74H0Z" fill="url(#area)"/>
+            <path d="M0 61L23 51 39 55 61 33 84 41 102 32 125 45 148 26 175 33 198 24 213 32 241 14 260 19 277 13 295 23 315 7" fill="none" stroke="#efffbc" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="315" cy="7" r="4" fill="#efffbc"/>
+          </svg>
+          <div class="preview-row"><span>Gross ₹1,00,000</span><span>Fees &amp; tax ₹2,000</span></div>
+        </div>
+      </section>
+      <section class="story" id="workflow">
+        <div class="section-head"><h2>From payment<br>to proof.</h2><p>Follow a settlement from the original payment to the amount that reached your bank.</p></div>
+        <div class="steps">
+          <article><small>(01)</small><h3>Bring records together</h3><p>Import invoices, gateway reports and bank statements from CSV or Excel.</p>
+            <div class="scene"><div><small>Source records</small><strong>3 files</strong><span>Invoices · Payouts · Bank</span></div></div></article>
+          <article><small>(02)</small><h3>Match the net deposit</h3><p>Compare the payment against the deposit after documented fees and taxes.</p>
+            <div class="scene"><div><small>Expected deposit</small><strong>₹98,000</strong><span>₹1,00,000 less ₹2,000</span></div></div></article>
+          <article><small>(03)</small><h3>Review the difference</h3><p>Inspect the source records behind each discrepancy before approving a correction.</p>
+            <div class="scene"><div><small>Example shortfall</small><strong>₹7.50</strong><span>Awaiting evidence</span></div></div></article>
+        </div>
+      </section>
+      <section id="controls" class="controls-band">
+        <p class="eyebrow">Financial controls</p><h2>Keep the final say.</h2>
+        <p>Orrislate prepares balanced journal drafts for review. A separate approver checks the evidence. Nothing posts automatically.</p>
+        <a class="pill" href="#questions">FAQ <span aria-hidden="true">↓</span></a>
+      </section>
+      <section id="questions" class="story questions">
+        <h2>Questions</h2>
+        <div>
+          <details><summary>Which files can I import?</summary><p>Upload CSV or XLSX files and map the columns to invoices, gateway payments, settlements, bank statements or ledger entries.</p></details>
+          <details><summary>How does Orrislate handle missing evidence?</summary><p>Unexplained differences stay open for review. You can inspect the source records and add supporting evidence before verification.</p></details>
+          <details><summary>Is this a live workspace?</summary><p>This walkthrough uses fictional amounts. It does not accept files, credentials or payments.</p></details>
+        </div>
+      </section>
+    </main>
+    <footer class="site-nav"><b>Orrislate</b><a href="#overview">Back to top ↑</a></footer>
+    </div></body></html>
